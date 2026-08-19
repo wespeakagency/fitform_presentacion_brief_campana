@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Presentación del concepto de campaña Video Hero Strong Pilates para Fitform.">
+  <title>Fitform | Video Hero Strong Pilates</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root{
+      --bone:#f5f2ee;
+      --stone:#d1cdc7;
+      --greige:#bdb7af;
+      --navy:#1a2232;
+      --teal:#244d4d;
+      --obsidian:#0b0f15;
+      --slate:#2f353b;
+      --led:#7c86ff;
+      --led-soft:#b9beff;
+      --cyan:#73d9ff;
+      --line:rgba(185,190,255,.24);
+      --glass:rgba(18,25,40,.72);
+      --shadow:0 30px 90px rgba(0,0,0,.45);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--obsidian)}
+    body{
+      margin:0;
+      color:var(--bone);
+      font-family:Inter,"Avenir Next","Helvetica Neue",Arial,sans-serif;
+      background:
+        radial-gradient(circle at 82% 8%,rgba(91,111,255,.22),transparent 30rem),
+        radial-gradient(circle at 12% 36%,rgba(36,77,77,.22),transparent 32rem),
+        linear-gradient(180deg,#090c12 0%,#0b0f15 38%,#0d1320 68%,#090c12 100%);
+      min-height:100vh;
+      overflow-x:hidden;
+    }
+    body:before{
+      content:"";
+      position:fixed;
+      inset:0;
+      z-index:-1;
+      pointer-events:none;
+      opacity:.36;
+      background:
+        linear-gradient(90deg,transparent 49.8%,rgba(124,134,255,.13) 50%,transparent 50.2%),
+        repeating-linear-gradient(0deg,rgba(255,255,255,.018) 0 1px,transparent 1px 5px);
+      mask-image:linear-gradient(180deg,#000,transparent 88%);
+    }
+    img{display:block;max-width:100%}
+    a{color:inherit}
+    .shell{width:min(1180px,calc(100% - 40px));margin:0 auto}
+    .topbar{
+      position:sticky;
+      top:14px;
+      z-index:40;
+      display:grid;
+      grid-template-columns:auto 1fr auto;
+      gap:16px;
+      align-items:center;
+      margin-top:14px;
+      padding:10px 12px;
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:18px;
+      background:rgba(8,12,19,.72);
+      backdrop-filter:blur(24px) saturate(145%);
+      box-shadow:0 18px 55px rgba(0,0,0,.28),0 0 32px rgba(124,134,255,.08);
+    }
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;padding:7px 10px}
+    .brand img{width:42px;height:25px;object-fit:contain;filter:invert(1) brightness(1.7)}
+    .brand span{font-family:Montserrat,"Avenir Next",sans-serif;font-size:12px;font-weight:800;letter-spacing:.18em}
+    .nav{display:flex;justify-content:center;gap:5px;flex-wrap:wrap}
+    .nav a,.print-btn{
+      padding:9px 11px;
+      border:1px solid transparent;
+      border-radius:12px;
+      color:rgba(245,242,238,.68);
+      background:transparent;
+      font:700 11px/1 Inter,"Avenir Next",sans-serif;
+      text-decoration:none;
+      cursor:pointer;
+      transition:.2s ease;
+    }
+    .nav a:hover{color:#fff;border-color:var(--line);background:rgba(124,134,255,.08)}
+    .print-btn{color:#fff;border-color:rgba(124,134,255,.34);background:rgba(124,134,255,.13)}
+    .print-btn:hover{transform:translateY(-1px);background:rgba(124,134,255,.22)}
+    .hero{
+      position:relative;
+      min-height:92vh;
+      display:flex;
+      align-items:flex-end;
+      margin-top:-68px;
+      padding:150px 0 74px;
+      overflow:hidden;
+    }
+    .hero-media{position:absolute;inset:0;z-index:0}
+    .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center}
+    .hero-media:after{
+      content:"";position:absolute;inset:0;
+      background:
+        linear-gradient(90deg,rgba(6,9,15,.96) 0%,rgba(7,10,17,.70) 48%,rgba(7,10,17,.20) 78%),
+        linear-gradient(180deg,rgba(5,8,13,.36),rgba(7,10,17,.18) 46%,#090c12 100%);
+    }
+    .hero-led{position:absolute;top:11%;right:5%;width:56%;height:42%;z-index:1;border-radius:50%;border:2px solid rgba(138,149,255,.42);filter:blur(2px);box-shadow:0 0 32px rgba(124,134,255,.46),0 0 110px rgba(100,113,255,.28);transform:rotate(-6deg)}
+    .hero-copy{position:relative;z-index:2;max-width:920px}
+    .kicker{display:flex;align-items:center;gap:10px;margin-bottom:19px;color:var(--led-soft);font-size:11px;font-weight:800;letter-spacing:.21em;text-transform:uppercase}
+    .kicker:before{content:"";width:48px;height:1px;background:linear-gradient(90deg,var(--cyan),var(--led));box-shadow:0 0 14px var(--led)}
+    h1,h2,h3,.display{font-family:Montserrat,"Avenir Next","Helvetica Neue",sans-serif}
+    .hero h1{margin:0;max-width:910px;font-size:clamp(62px,10.8vw,142px);line-height:.82;letter-spacing:-.07em;text-transform:uppercase;font-weight:800}
+    .hero h1 span{display:block;color:transparent;-webkit-text-stroke:1px rgba(245,242,238,.58);text-shadow:0 0 28px rgba(124,134,255,.12)}
+    .hero-lead{max-width:730px;margin:30px 0 0;color:rgba(245,242,238,.78);font-size:clamp(17px,2vw,22px);line-height:1.55}
+    .hero-line{display:inline-block;margin-top:28px;padding:11px 15px;border-left:2px solid var(--led);background:linear-gradient(90deg,rgba(124,134,255,.13),transparent);color:#fff;font-family:Montserrat,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .quick-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:44px;max-width:840px}
+    .fact{padding:15px 17px;border-top:1px solid rgba(185,190,255,.38);background:linear-gradient(180deg,rgba(24,32,49,.64),rgba(10,14,23,.32));backdrop-filter:blur(18px)}
+    .fact span{display:block;color:rgba(245,242,238,.49);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    .fact strong{display:block;margin-top:8px;font-family:Montserrat,sans-serif;font-size:18px;line-height:1.2}
+    section{position:relative;padding:104px 0}
+    .section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.55fr);gap:36px;align-items:end;margin-bottom:42px}
+    .section-no{display:block;margin-bottom:12px;color:var(--led-soft);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+    .section-head h2{margin:0;max-width:760px;font-size:clamp(38px,5.6vw,76px);line-height:.95;letter-spacing:-.045em;font-weight:700}
+    .section-head p{margin:0;color:rgba(245,242,238,.62);font-size:15px;line-height:1.62}
+    .idea-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:22px;align-items:stretch}
+    .copy-panel{display:flex;flex-direction:column;justify-content:center;padding:clamp(26px,4vw,54px);border:1px solid rgba(255,255,255,.09);border-radius:var(--radius);background:linear-gradient(145deg,rgba(26,34,50,.90),rgba(9,13,21,.94));box-shadow:var(--shadow)}
+    .copy-panel .big-copy{margin:0;color:#fff;font-family:Montserrat,sans-serif;font-size:clamp(27px,3.3vw,47px);line-height:1.1;letter-spacing:-.035em;font-weight:600}
+    .copy-panel p{margin:24px 0 0;color:rgba(245,242,238,.69);line-height:1.7}
+    .image-panel{position:relative;min-height:520px;overflow:hidden;border-radius:var(--radius);border:1px solid rgba(185,190,255,.18);box-shadow:var(--shadow)}
+    .image-panel img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+    .image-panel:hover img{transform:scale(1.025)}
+    .image-panel:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,10,17,.82))}
+    .image-caption{position:absolute;left:23px;right:23px;bottom:20px;z-index:2;display:flex;justify-content:space-between;gap:16px;align-items:end}
+    .image-caption strong{font-family:Montserrat,sans-serif;font-size:20px}
+    .image-caption span{max-width:300px;color:rgba(245,242,238,.64);font-size:12px;line-height:1.45;text-align:right}
+    .discover{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--line)}
+    .discover-item{min-height:250px;padding:25px 20px;background:linear-gradient(180deg,#141c2b,#0c111b);display:flex;flex-direction:column;justify-content:space-between}
+    .discover-item b{color:var(--led-soft);font-family:Montserrat,sans-serif;font-size:34px;font-weight:500}
+    .discover-item strong{font-family:Montserrat,sans-serif;font-size:17px}
+    .discover-item p{margin:8px 0 0;color:rgba(245,242,238,.54);font-size:12px;line-height:1.5}
+    .objective-wrap{position:relative;padding:62px 0}
+    .objective-wrap:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(92,106,255,.16),transparent 64%);pointer-events:none}
+    .objectives{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .objective{position:relative;padding:40px 34px;min-height:300px}
+    .objective+.objective{border-left:1px solid var(--line)}
+    .objective small{color:var(--led-soft);font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+    .objective h3{margin:24px 0 14px;font-size:clamp(27px,3vw,42px);line-height:1;font-weight:600}
+    .objective p{margin:0;color:rgba(245,242,238,.61);line-height:1.65}
+    .objective .signal{position:absolute;left:34px;right:34px;bottom:28px;height:2px;background:linear-gradient(90deg,var(--led),transparent);box-shadow:0 0 16px rgba(124,134,255,.52)}
+    .world-grid{display:grid;grid-template-columns:1.18fr .82fr;grid-template-rows:360px 360px;gap:15px}
+    .world-card{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid rgba(255,255,255,.09);background:var(--navy)}
+    .world-card.wide{grid-row:span 2}
+    .world-card img{width:100%;height:100%;object-fit:cover;transition:transform .75s ease,filter .75s ease}
+    .world-card:hover img{transform:scale(1.025);filter:brightness(1.08)}
+    .world-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 44%,rgba(6,9,15,.92))}
+    .world-copy{position:absolute;z-index:2;left:25px;right:25px;bottom:22px}
+    .world-copy span{color:var(--led-soft);font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    .world-copy h3{margin:8px 0 0;font-size:clamp(20px,2.2vw,31px);line-height:1.1}
+    .production{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center;padding:48px;border-radius:var(--radius);background:var(--bone);color:var(--navy)}
+    .production h2{margin:0;font-size:clamp(38px,5vw,68px);line-height:.94;letter-spacing:-.045em}
+    .production-copy{display:grid;gap:17px}
+    .production-row{display:grid;grid-template-columns:42px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid rgba(26,34,50,.16)}
+    .production-row:last-child{border-bottom:0}
+    .production-row b{color:var(--teal);font-family:Montserrat,sans-serif;font-size:13px}
+    .production-row strong{display:block;font-family:Montserrat,sans-serif;font-size:18px}
+    .production-row p{margin:5px 0 0;color:rgba(26,34,50,.67);font-size:13px;line-height:1.55}
+    .deliverables{display:grid;grid-template-columns:.9fr 1.1fr;gap:15px}
+    .deliverable-main,.deliverable-side{border-radius:var(--radius);overflow:hidden}
+    .deliverable-main{position:relative;min-height:580px;border:1px solid rgba(185,190,255,.19)}
+    .deliverable-main img{width:100%;height:100%;object-fit:cover}
+    .deliverable-main:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,10,17,.12),rgba(7,10,17,.94))}
+    .deliverable-main-copy{position:absolute;z-index:2;left:35px;right:35px;bottom:34px}
+    .deliverable-main-copy .number{display:block;color:var(--led-soft);font-family:Montserrat,sans-serif;font-size:110px;line-height:.7;font-weight:700;letter-spacing:-.08em}
+    .deliverable-main-copy h3{margin:24px 0 10px;font-size:34px}
+    .deliverable-main-copy p{max-width:540px;margin:0;color:rgba(245,242,238,.64);line-height:1.55}
+    .deliverable-side{display:grid;grid-template-rows:1fr 1fr;gap:15px}
+    .deliverable-box{padding:37px;border:1px solid rgba(255,255,255,.09);background:linear-gradient(145deg,rgba(26,34,50,.88),rgba(10,14,22,.94))}
+    .deliverable-box .number{color:var(--led-soft);font-family:Montserrat,sans-serif;font-size:66px;line-height:.8;font-weight:700;letter-spacing:-.06em}
+    .deliverable-box h3{margin:24px 0 10px;font-size:25px}
+    .deliverable-box p{margin:0;color:rgba(245,242,238,.62);line-height:1.58}
+    .logic{margin-top:15px;padding:25px 29px;border-left:2px solid var(--led);background:linear-gradient(90deg,rgba(124,134,255,.12),rgba(124,134,255,.02));font-family:Montserrat,sans-serif;font-size:clamp(18px,2.2vw,27px);line-height:1.38}
+    .approval{position:relative;overflow:hidden;min-height:690px;display:flex;align-items:flex-end;padding:62px;border-radius:var(--radius);border:1px solid rgba(185,190,255,.18);box-shadow:var(--shadow)}
+    .approval img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+    .approval:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,9,15,.97),rgba(6,9,15,.73) 58%,rgba(6,9,15,.22)),linear-gradient(180deg,rgba(6,9,15,.15),rgba(6,9,15,.94))}
+    .approval-content{position:relative;z-index:2;max-width:780px}
+    .approval h2{margin:0;font-size:clamp(45px,7vw,92px);line-height:.9;letter-spacing:-.055em}
+    .approval-list{display:flex;flex-wrap:wrap;gap:9px;margin:30px 0 0;padding:0;list-style:none}
+    .approval-list li{padding:10px 13px;border:1px solid rgba(185,190,255,.24);border-radius:999px;background:rgba(124,134,255,.08);color:rgba(245,242,238,.77);font-size:12px;font-weight:700}
+    .next{margin-top:33px;color:#fff;font-family:Montserrat,sans-serif;font-size:21px;line-height:1.45}
+    .footer{padding:34px 0 60px;display:flex;justify-content:space-between;gap:25px;color:rgba(245,242,238,.42);font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media(max-width:980px){
+      .topbar{grid-template-columns:auto 1fr}.nav{display:none}.print-btn{justify-self:end}
+      .section-head,.idea-grid,.production,.deliverables{grid-template-columns:1fr}
+      .discover{grid-template-columns:repeat(2,1fr)}
+      .discover-item:last-child{grid-column:span 2}
+      .objectives{grid-template-columns:1fr}.objective+.objective{border-left:0;border-top:1px solid var(--line)}
+      .world-grid{grid-template-columns:1fr;grid-template-rows:420px 330px 330px}.world-card.wide{grid-row:span 1}
+      .deliverable-side{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+    }
+    @media(max-width:680px){
+      .shell{width:min(100% - 24px,1180px)}.topbar{top:8px;margin-top:8px}.brand span{display:none}
+      .hero{min-height:86vh;padding:130px 0 50px}.hero h1{font-size:58px}.hero-led{width:90%;right:-15%}
+      .quick-facts{grid-template-columns:1fr}.section-head{gap:18px}.section-head h2{font-size:42px}
+      section{padding:72px 0}.image-panel{min-height:370px}.discover{grid-template-columns:1fr}.discover-item:last-child{grid-column:auto}
+      .world-grid{grid-template-rows:330px 280px 280px}.production{padding:30px 24px}.deliverable-main{min-height:500px}.deliverable-side{grid-template-columns:1fr}
+      .approval{min-height:720px;padding:36px 24px}.approval h2{font-size:53px}.footer{flex-direction:column}
+    }
+    @media print{
+      @page{size:A4;margin:12mm}
+      body{background:#090c12!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+      .topbar{display:none}.hero{margin-top:0;min-height:260mm;break-after:page}.reveal{opacity:1;transform:none}
+      section{break-inside:avoid;break-after:page;padding:18mm 0}.footer{break-before:page}.image-panel,.world-card,.deliverable-main,.approval{break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+  <div class="shell topbar">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <img src="assets/img-01-5a3aa7903b.png" alt="Símbolo de Fitform">
+      <span>FITFORM</span>
+    </a>
+    <nav class="nav" aria-label="Secciones de la presentación">
+      <a href="#idea">La idea</a>
+      <a href="#objetivos">Objetivos</a>
+      <a href="#mundo">La experiencia</a>
+      <a href="#produccion">Producción</a>
+      <a href="#entregables">Entregables</a>
+    </nav>
+    <button class="print-btn" id="printBtn" type="button">Exportar / imprimir</button>
+  </div>
+
+  <header class="hero" id="inicio">
+    <div class="hero-media"><img src="assets/img-02-6452182294.png" alt="Estudio Fitform iluminado en azul"></div>
+    <div class="hero-led" aria-hidden="true"></div>
+    <div class="shell hero-copy reveal">
+      <div class="kicker">Propuesta de campaña · Video Hero</div>
+      <h1>Ríndete al <span>temblor.</span></h1>
+      <p class="hero-lead">Dos amigas entran a su primera clase de Strong Pilates y viven una experiencia tan intensa que parece una película de suspenso… pero da risa.</p>
+      <div class="hero-line">Strong Pilates como nunca lo habías visto</div>
+      <div class="quick-facts" aria-label="Resumen de la campaña">
+        <div class="fact"><span>Pieza principal</span><strong>1 Video Hero</strong></div>
+        <div class="fact"><span>Universo de campaña</span><strong>6 microcontenidos</strong></div>
+        <div class="fact"><span>Experiencia</span><strong>Intensa · divertida · memorable</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="idea" class="shell reveal">
+      <div class="section-head">
+        <div><span class="section-no">01 · La idea</span><h2>Una primera clase imposible de olvidar.</h2></div>
+        <p>Presentamos Fitform a través de una historia, no de una explicación. El público entra al estudio con las protagonistas y descubre la experiencia al mismo tiempo que ellas.</p>
+      </div>
+      <div class="idea-grid">
+        <article class="copy-panel">
+          <p class="big-copy">Convertimos una primera clase de Strong Pilates en un falso tráiler de suspenso.</p>
+          <p>La intensidad real de la clase se lleva al extremo mediante actuación, música, sonido y edición. El resultado informa sin sentirse educativo: genera curiosidad, conversación y una asociación inmediata con Fitform.</p>
+        </article>
+        <figure class="image-panel">
+          <img src="assets/img-03-b55c3d4c2e.png" alt="Coach cambia los resortes mientras una alumna reacciona con preocupación">
+          <figcaption class="image-caption"><strong>El suspenso nace de sensaciones reales.</strong><span>Más resistencia. Más control. Cinco repeticiones más.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell reveal" aria-labelledby="descubrir-title">
+      <div class="section-head">
+        <div><span class="section-no">02 · Aprender sin explicación</span><h2 id="descubrir-title">La clase se entiende mientras la historia avanza.</h2></div>
+        <p>Cada elemento de Strong Pilates se convierte en parte de la trama y del humor.</p>
+      </div>
+      <div class="discover">
+        <article class="discover-item"><b>01</b><div><strong>Fuerza y control</strong><p>El cuerpo trabaja con intención durante cada movimiento.</p></div></article>
+        <article class="discover-item"><b>02</b><div><strong>El temblor</strong><p>El esfuerzo se siente y se vuelve el símbolo de la campaña.</p></div></article>
+        <article class="discover-item"><b>03</b><div><strong>Reformer y resortes</strong><p>La resistencia cambia y transforma la experiencia.</p></div></article>
+        <article class="discover-item"><b>04</b><div><strong>Correas y pesas</strong><p>Los detalles del equipo construyen tensión visual.</p></div></article>
+        <article class="discover-item"><b>05</b><div><strong>Calcetines</strong><p>Un elemento práctico se convierte en un momento memorable.</p></div></article>
+      </div>
+    </section>
+
+    <section id="objetivos" class="objective-wrap reveal">
+      <div class="shell">
+        <div class="section-head">
+          <div><span class="section-no">03 · Objetivos</span><h2>Una campaña que atrae, conversa y convierte.</h2></div>
+          <p>El Hero construye el universo de Fitform. Cada pieza corta toma una sensación de ese mundo y la convierte en una historia propia.</p>
+        </div>
+        <div class="objectives">
+          <article class="objective"><small>Reconocimiento</small><h3>Ser recordados.</h3><p>Alcance, reproducciones completas y recuerdo de campaña mediante un concepto visual diferente.</p><span class="signal"></span></article>
+          <article class="objective"><small>Comunidad</small><h3>Provocar conversación.</h3><p>Comentarios, compartidos, guardados e interacción alrededor de situaciones reconocibles.</p><span class="signal"></span></article>
+          <article class="objective"><small>Conversión</small><h3>Convertir curiosidad en acción.</h3><p>Clics, visitas a la página y registros para reservar una primera clase.</p><span class="signal"></span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="mundo" class="shell reveal">
+      <div class="section-head">
+        <div><span class="section-no">04 · El mundo Fitform</span><h2>Oscuridad, fuerza y una comunidad que ya sabe lo que viene.</h2></div>
+        <p>El estudio real es parte del personaje: filas de Reformers, espejos, profundidad y luz LED azul construyen una atmósfera envolvente.</p>
+      </div>
+      <div class="world-grid">
+        <article class="world-card wide"><img src="assets/img-04-5a39471883.png" alt="Alumnas habituales entrenan en el estudio Fitform"><div class="world-copy"><span>La comunidad</span><h3>Un grupo que aporta energía y complicidad.</h3></div></article>
+        <article class="world-card"><img src="assets/img-05-0ea2ec49ed.png" alt="Detalle de calcetines antiderrapantes durante la clase"><div class="world-copy"><span>Los detalles</span><h3>Todo tiene una función.</h3></div></article>
+        <article class="world-card"><img src="assets/img-06-5aaf971c45.png" alt="Alumnas trabajan con pesas durante Strong Pilates"><div class="world-copy"><span>La intensidad</span><h3>Hasta lo pequeño se siente.</h3></div></article>
+      </div>
+    </section>
+
+    <section id="produccion" class="shell reveal">
+      <div class="production">
+        <div><span class="section-no">05 · Producción</span><h2>Grande en pantalla. Realizable en Fitform.</h2></div>
+        <div class="production-copy">
+          <div class="production-row"><b>01</b><div><strong>Locación real</strong><p>Todo sucede dentro de las instalaciones de Fitform y aprovecha su identidad visual.</p></div></div>
+          <div class="production-row"><b>02</b><div><strong>Puesta práctica</strong><p>Pocos desplazamientos, acciones claras y profundidad para hacer que el estudio se sienta más grande.</p></div></div>
+          <div class="production-row"><b>03</b><div><strong>Suspenso desde la ejecución</strong><p>La tensión se construye con interpretación, luz, música, sonido y ritmo de edición.</p></div></div>
+          <div class="production-row"><b>04</b><div><strong>Esfuerzo controlado</strong><p>No se realizarán caídas, golpes ni ejercicios peligrosos. La exageración vive en el lenguaje audiovisual.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="entregables" class="shell reveal">
+      <div class="section-head">
+        <div><span class="section-no">06 · Entregables</span><h2>Una historia principal. Seis nuevas puertas de entrada.</h2></div>
+        <p>Cada contenido funciona por sí mismo y, al mismo tiempo, amplía el universo de la campaña.</p>
+      </div>
+      <div class="deliverables">
+        <article class="deliverable-main"><img src="assets/img-07-095fff7e44.png" alt="Cierre de la historia dentro del estudio Fitform"><div class="deliverable-main-copy"><span class="number">1</span><h3>Video Hero</h3><p>Una historia completa de aproximadamente 3 minutos que presenta el concepto, los personajes y la experiencia Strong Pilates.</p></div></article>
+        <div class="deliverable-side">
+          <article class="deliverable-box"><span class="number">5</span><h3>Microcontenidos derivados</h3><p>Momentos breves con una idea propia para mantener viva la conversación alrededor de la campaña.</p></article>
+          <article class="deliverable-box"><span class="number">1</span><h3>Pieza de conversión</h3><p>Un contenido vertical con un llamado directo para visitar la página y reservar una clase.</p></article>
+        </div>
+      </div>
+      <div class="logic">El Hero presenta el mundo. Los microcontenidos convierten sus mejores momentos en nuevas historias para reconocimiento, comunidad y registro.</div>
+    </section>
+
+    <section class="shell reveal">
+      <div class="approval">
+        <img src="assets/img-08-e1ac138c26.png" alt="Dos protagonistas entran al estudio mientras la Coach las espera">
+        <div class="approval-content">
+          <span class="section-no">07 · Para avanzar</span>
+          <h2>La primera clase comienza con una decisión.</h2>
+          <ul class="approval-list">
+            <li>Concepto de falso tráiler de suspenso</li>
+            <li>Línea final: “Ríndete al temblor”</li>
+            <li>Casting y vestuario</li>
+            <li>Fecha de grabación</li>
+            <li>Logotipo, CTA y enlace de reserva</li>
+          </ul>
+          <p class="next">Con la aprobación del concepto, cerramos casting, vestuario, plan de rodaje y versiones finales de cada CTA.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell footer"><span>Fitform · Strong Pilates</span><span>Video Hero · Ríndete al temblor</span></footer>
+  <script>
+    document.getElementById("printBtn").addEventListener("click",()=>window.print());
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}
+    }),{threshold:.08});
+    document.querySelectorAll(".reveal").forEach(element=>observer.observe(element));
+  </script>
+</body>
+</html>
